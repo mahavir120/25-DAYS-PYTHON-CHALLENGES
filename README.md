@@ -1,1 +1,1 @@
-# 25 days python channlenge is activated
+# 25 days python challenge is activated

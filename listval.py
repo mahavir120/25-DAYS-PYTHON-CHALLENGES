@@ -23,3 +23,7 @@ data.pop()
 print(len(data))
 # length of i=list is decrease now by one
 print(data)    
+
+#inserting an element in a certain index
+data.insert(5,1001)
+print(data)

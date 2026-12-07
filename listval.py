@@ -7,3 +7,12 @@ data.append(10)
 data.append(20)
 
 print(data)
+# finding the length fot the list 
+print(len(data))
+
+data.append(30)
+data.append(40)
+data.append(50)
+print(len(data))
+for d in data: 
+    print(d,end=" ")

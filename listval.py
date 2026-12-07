@@ -16,3 +16,10 @@ data.append(50)
 print(len(data))
 for d in data: 
     print(d,end=" ")
+
+
+# pop operations
+data.pop()
+print(len(data))
+# length of i=list is decrease now by one
+print(data)    

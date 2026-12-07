@@ -27,3 +27,6 @@ print(data)
 #inserting an element in a certain index
 data.insert(5,1001)
 print(data)
+data.extend([11,1,1,1,2,2,3,3,4])
+print(data)
+print(len(data))

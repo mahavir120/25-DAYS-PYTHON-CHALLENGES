@@ -35,3 +35,8 @@ print(len(data))
 data[0]=1010
 print(data)
 print(len(data))
+
+#cearing the entries list simply emptied
+
+data.clear()
+print(len(data))

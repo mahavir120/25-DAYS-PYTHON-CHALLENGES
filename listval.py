@@ -30,3 +30,8 @@ print(data)
 data.extend([11,1,1,1,2,2,3,3,4])
 print(data)
 print(len(data))
+
+# eltering vale at index using index value
+data[0]=1010
+print(data)
+print(len(data))

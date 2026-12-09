@@ -4,3 +4,7 @@
 #func structure
 def hello():
     pass
+
+
+#calling a defined func
+hello()

@@ -5,3 +5,9 @@ print(dictdata)
 print(dictdata.keys())
 # finding the values of the dicts using the values() mehtod
 print(dictdata.values())
+for value in dictdata.values():
+    print(value)
+
+dictdata["salary"]=29000;
+dictdata["address"]="jamshedpur"
+print(dictdata)    

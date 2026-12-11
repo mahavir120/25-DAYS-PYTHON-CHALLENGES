@@ -8,3 +8,9 @@ def hello():
 
 #calling a defined func
 hello()
+
+def coding():
+    print("hello coidng in python language")
+
+
+coding()

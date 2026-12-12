@@ -9,4 +9,13 @@ class Student:
 
 
 student=Student() 
-print(student.name)   
+print(student.name)  
+
+
+
+# class with init methon also known as constructor
+
+class Teacher:
+    def __init__(self):
+        pass
+

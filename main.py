@@ -1,2 +1,8 @@
-# starting with hello world
-print("hello world")
+print("hello welcome to teh coding in python language")
+
+
+class Helloc:
+    pass
+
+def hellcoding():
+    pass

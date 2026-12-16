@@ -21,5 +21,12 @@ class Teacher:
         self.age=age
         self.subjects=subjects
 
-        
+
+
+ # creating object of teacher class
+
+
+teacher = Teacher("mahavir", 28,"python")
+print(teacher)
+print(teacher.name)       
         

@@ -6,3 +6,10 @@ class Helloc:
 
 def hellcoding():
     pass
+
+
+# some new task
+
+class Node:
+    def __init__(self):
+        pass

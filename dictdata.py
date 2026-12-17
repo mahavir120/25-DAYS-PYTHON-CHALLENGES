@@ -11,3 +11,8 @@ for value in dictdata.values():
 dictdata["salary"]=29000;
 dictdata["address"]="jamshedpur"
 print(dictdata)    
+
+# a list inside a dict
+
+listdict={1:[1,2,2,2,2,3],"names":["mohan","sohan","vikash"]}
+print(listdict)

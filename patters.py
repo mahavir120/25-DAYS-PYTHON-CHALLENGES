@@ -5,4 +5,10 @@ for x in range(6):
     for y in range(6):
         print("*", end=" ")
 
-    print()    
+    print()  
+
+
+for i in range(6):
+    for j in range(i,6):
+        print("*", end=" ")
+    print()          

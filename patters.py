@@ -20,3 +20,12 @@ for i in range(6):
     for k in range(i):
         print("*", end=" ")
     print()            
+
+
+# printing numbers patterns
+
+
+for i in range(6):
+    for j in range(6):
+        print(j,end=" ")
+    print()    

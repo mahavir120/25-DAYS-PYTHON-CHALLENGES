@@ -9,3 +9,7 @@ print(type(name))
 var_x=1001
 print(var_x)
 print(type(var_x))
+
+
+def print_hello():
+    print("hello from the python data science technlogy")
